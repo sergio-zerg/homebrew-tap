@@ -15,4 +15,4 @@ brew install --cask sergio-zerg/tap/sberdisk          # утилита и MCP-с
 brew install --cask sergio-zerg/tap/rclone-sberdisk   # rclone с модулем СберДиска
 ```
 
-macOS и Linux. Бинарники не подписаны Apple; после установки формула снимает с них флаг карантина.
+Только macOS (это casks Homebrew). Linux и Windows: архивы в [выпусках](https://github.com/sergio-zerg/sberdisk-bridge/releases/latest). Бинарники не подписаны Apple; после установки формула снимает с них флаг карантина.

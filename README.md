@@ -15,4 +15,4 @@ brew install --cask sergio-zerg/tap/sberdisk          # CLI and MCP server: sber
 brew install --cask sergio-zerg/tap/rclone-sberdisk   # rclone with the SberDisk backend
 ```
 
-macOS and Linux. The binaries are not signed by Apple; the casks remove the quarantine flag after install.
+macOS only (Homebrew casks). Linux and Windows: archives in the [releases](https://github.com/sergio-zerg/sberdisk-bridge/releases/latest). The binaries are not signed by Apple; the casks remove the quarantine flag after install.
